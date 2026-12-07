@@ -22,7 +22,7 @@ if not exist "%DATA%\library-data\catalog.json" (
 if not exist "%EXE%" (
   echo [Lastbook Portable] ERROR: Portable app not found.
   echo Expected: "%ROOT%App\Lastbook.exe"
-  echo Build and copy the app first. See portable\README.ru.md in the repo.
+  echo Build and copy the app first. See portable\README.md in the repo.
   pause
   exit /b 3
 )
